@@ -1,0 +1,3 @@
+#### Legenda:
+
+**SJ** = São João
